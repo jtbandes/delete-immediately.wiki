@@ -17,7 +17,7 @@ h2. Tips/FAQ
 
 h3. Leopard support (or Tiger, or anything else)
 
-Delete Immediately doesn't currently support anything operating system below Snow Leopard (10.6). Services work differently on previous systems, and don't show up in the context menu. Contextual menu plugins are more difficult to create than Services, and are deprecated in Snow Leopard. Support for older systems may eventually be added.
+Delete Immediately doesn't currently support any operating system below Snow Leopard (10.6). Services work differently on previous systems, and don't show up in the context menu. Contextual menu plugins are more difficult to create than Services, and are deprecated in Snow Leopard. Support for older systems may eventually be added.
 
 h3. Confirmation dialog
 
