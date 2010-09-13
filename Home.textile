@@ -1,20 +1,24 @@
 h1. Delete Immediately
 
-A standalone Mac OS X 10.6 Snow Leopard Service to delete files and folders immediately, bypassing the Trash. By Jacob Bandes-Storch (a.k.a. jtbandes), 2009.
+Delete Immediately is a standalone Service for Snow Leopard to delete files and folders immediately, bypassing the Trash. It appears in Finder in the Services menu and the context menu, allowing quick and easy deletion of files and folders without the Trash. It even works on files that are already in the Trash!
 
-h2. Info
+!http://img530.imageshack.us/img530/9967/finder2.png(Context menu)!
 
-This service takes care of the common request for the ability to delete files in Finder without them going to the Trash. A common solution was to open Terminal and use rm(1), which was tedious. This Service appears in the Services menu and the Finder context menu, allowing quick and easy deletion of files and folders without the Trash. It even works on files that are already in the Trash!
+!http://img299.imageshack.us/img299/6972/finder1.png(Services menu)!
 
-h2. Notes
+h2. Installation
 
- * By default, the service pops up a warning/confirmation dialog before you delete a file. The code which adds a "Don't show this warning again" checkbox has been intentionally commented out to prevent users from making bad mistakes. However, the service still respects the (now hidden) preference to bypass this confirmation. If you really want to do this, and you promise not to delete any important files by accident, you have two options:
- ** Uncomment the relevant code and build your own version of the service
- ** Use this Terminal command:
+# Download the service from the Downloads tab and extract it, or grab the source and build it yourself.
+# Move the @.service@ bundle into @~/Library/Services@ (for you only) or @/Library/Services@ (for all users of the computer).
+# Log out and log back in for the system to recognize the service. You may need to check to see if it's enabled in the Services section of the Keyboard Shortcuts in the system Keyboard preferences.
+# Go forth and _delete responsibly_!
 
-pre. defaults write net.bandes-storch.Delete-Immediately DIWarnBeforeDelete -bool NO
+h2. Tips/FAQ
 
-h2. Todo
+h3. Leopard support (or Tiger, or anything else)
 
-* Delete Immediately needs an icon!
-* Localize into other languages
+Delete Immediately doesn't currently support anything operating system below Snow Leopard (10.6). Services work differently on previous systems, and don't show up in the context menu. Contextual menu plugins are more difficult to create than Services, and are deprecated in Snow Leopard. Support for older systems may eventually be added..
+
+h3. Confirmation dialog
+
+See the @README@ file for how to disable the confirmation dialog if you _really_ want to.
