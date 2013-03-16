@@ -8,7 +8,7 @@ Delete Immediately is a standalone Service for Snow Leopard to delete files and 
 
 h2. Installation
 
-# Download the service from the Downloads tab and extract it, or grab the source and build it yourself.
+# Download the zipped service "from the repository":https://github.com/jtbandes/delete-immediately/raw/master/Delete%20Immediately.service.zip and extract it, or grab the source and build it yourself.
 # Move the @.service@ bundle into @~/Library/Services@ (for you only) or @/Library/Services@ (for all users of the computer).
 # Log out and log back in for the system to recognize the service. You may need to check to see if it's enabled in the Services section of the Keyboard Shortcuts in the system Keyboard preferences.
 # Go forth and _delete responsibly_!
