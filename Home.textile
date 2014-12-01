@@ -2,9 +2,9 @@ h1. Delete Immediately
 
 Delete Immediately is a standalone Service for Snow Leopard to delete files and folders immediately, bypassing the Trash. It appears in Finder in the Services menu and the context menu, allowing quick and easy deletion of files and folders without the Trash. It even works on files that are already in the Trash!
 
-!http://grab.by/1uVe(Context menu)!
+!http://new.tinygrab.com/907ad368f36cdd7d495c0401542a3cd2.png(Context menu)!
 
-!http://grab.by/1uVd(Services menu)!
+!http://new.tinygrab.com/f933f51777d6da62e91f0f7eb85013e8.png(Services menu)!
 
 h2. Installation
 
